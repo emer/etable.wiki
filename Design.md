@@ -49,6 +49,7 @@ We can look at [Gonum](https://github.com/gonum/gonum) api to see how they’ve 
 
 * `gonum/mat.Dense` is backed by the blas64 type.  It actually DOES look like there is a bug in the Pi parser, because Symbols does not show all the methods in dense_arithmetic which are actually implemented as methods on Dense for all the basic arithmetic ops etc.  This is not an interface though, just methods on a concrete type, similar to what I ended up doing on the mat32 Vec3 etc.
 
-* most of the heavy-lifting in `gonum/mat` just copies the source to a Dense and runs it through blas anyway.  So we don't need to sweat it too much.
+* most of the heavy-lifting in `gonum/mat` just copies the source to a Dense and runs it through blas anyway.  So we don't need to sweat it too much.  The basic logic is that we're going to be a lot faster than Python anyway, so who cares.. :)
+
 
 
