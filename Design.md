@@ -51,5 +51,8 @@ We can look at [Gonum](https://github.com/gonum/gonum) api to see how they’ve 
 
 * most of the heavy-lifting in `gonum/mat` just copies the source to a Dense and runs it through blas anyway.  So we don't need to sweat it too much.  The basic logic is that we're going to be a lot faster than Python anyway, so who cares.. :)
 
+## Specific cases
+
+* Use `etensor.UpdtFloat` (rename to SetFloat) for all "InitVals" kinds of functionality, but can add a `SetZero` function for convenience.
 
 
