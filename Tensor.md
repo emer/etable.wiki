@@ -1,4 +1,4 @@
-# Tensors
+# Tensor
 
 Most important to read: The [Tensor](https://godoc.org/github.com/emer/etable/etensor#Tensor) `interface`
 
