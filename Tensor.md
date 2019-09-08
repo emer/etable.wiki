@@ -1,5 +1,3 @@
-# Tensor
-
 Most important to read: The [Tensor](https://godoc.org/github.com/emer/etable/etensor#Tensor) `interface`
 
 The `float64` and `string` types have special access methods because any number can be represented by the float, and anything at all can be represented by a string.
