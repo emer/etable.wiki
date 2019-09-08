@@ -1,5 +1,3 @@
-# Table Index Views
-
 Sorting, filtering, splitting, etc all take advantage of the **index view** of a table, which is simply a pointer to a [[Table]] along with a `[]int` slice of indexes.
 
 See: [IdxView](https://godoc.org/github.com/emer/etable/etable#IdxView) for all the methods.
