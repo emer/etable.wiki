@@ -11,3 +11,13 @@ import (
 	_ "github.com/emer/etable/etview" // include to get gui views
 )
 ```
+
+# TableCol example
+
+The `TableCol` does a similarity matrix of a given column of data in a table, using an IdxView of the table:
+
+```Go
+	rels = etable.NewIdxView(ss.TstTrlLog)
+	rels.SortCol(ss.TstTrlLog.ColIdx("TrialName"), true) // any repeated trial names will be grouped
+	simat.TableCol(ss.HiddenRel.SimMat, rels, "Hidden", "TrialName", metric.Cosine64)
+```
