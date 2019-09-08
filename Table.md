@@ -2,7 +2,8 @@
 
 An `etable.Table` is essentially just a slice of `etensor.Tensor` columns, where the rows are the outer-most dimension of the Tensor (i.e., the first dimension for RowMajor).
 
-Docs: [Table](https://godoc.org/github.com/emer/etable/etable#Table)
+* Summary -- read info here: [etable](https://godoc.org/github.com/emer/etable/etable)
+* Table type docs: [Table](https://godoc.org/github.com/emer/etable/etable#Table)
 
 # Schema
 
