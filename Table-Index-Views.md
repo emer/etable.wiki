@@ -10,4 +10,4 @@ To "cache out" an index view into a Table that is physically organized in the or
 
 # Splits
 
-[Splits](https://godoc.org/github.com/emer/etable/etable#Splits) is a list (slice) of `IdxView`'s, representing multiple different splits of table rows.  See [[Splitting]].
+[Splits](https://godoc.org/github.com/emer/etable/etable#Splits) is a list (slice) of `IdxView`'s, representing multiple different splits of table rows.  See [[Splits]].
