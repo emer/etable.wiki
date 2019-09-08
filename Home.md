@@ -9,6 +9,8 @@ User How-To:
     + [[Filtering]] -- how to filter a table
     + [[Splitting]] -- how to split a table into multiple subsets -- a "pivot table" -- key function for advanced analysis
     + [[Aggregating]] -- how to aggregate over table splits
+* [[SimMat]] -- similarity / distance matrix computation
+    + [[Metrics]] -- similarity / distance metrics
 
 Developer Info:
 * [[Design]] -- notes on overall implementation design.
