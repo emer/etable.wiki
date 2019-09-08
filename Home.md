@@ -1,7 +1,9 @@
 Welcome to the `etable` wiki!
 
-User How-To:
+# User How-To
+
 * Install: use standard go installation techniques -- nothing special here.  See also [emergent Install](https://github.com/emer/emergent/wiki/Install) page.
+* [dataproc](https://github.com/emer/etable/tree/master/examples/dataproc) -- see this example for sample code based on `pandas` tutorial at: https://jakevdp.github.io/PythonDataScienceHandbook/03.08-aggregation-and-grouping.html
 * [[Tensor]] -- Special things for tensors, including reshaping, sub-spaces.
 * [[Table]] -- a `etable.Table` is essentially just a slice of `etensor.Tensor` columns, where the rows are the outer-most dimension of the Tensor (i.e., the first dimension for RowMajor).
     + [[Table Cell Access]] -- Convenient methods that access table cells
@@ -13,5 +15,6 @@ User How-To:
 * [[SimMat]] -- similarity / distance matrix computation
     + [[Metrics]] -- similarity / distance metrics
 
-Developer Info:
+# For Developers
+
 * [[Design]] -- notes on overall implementation design.
