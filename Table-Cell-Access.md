@@ -1,5 +1,3 @@
-# Table Cell Access
-
 A `cell` in an `etable.Table` is the data at one row of a given column.
 
 There are `float64`, `string` and `Tensor` cell accessor methods to read and write to cells:
