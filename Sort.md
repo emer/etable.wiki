@@ -1,5 +1,3 @@
-# Sort
-
 The `Table` does not directly contain any sorting methods.
 
 Instead, you first create an [IdxView](https://godoc.org/github.com/emer/etable/etable#IdxView) of the table, and then call one of the various `Sort` methods on it.
