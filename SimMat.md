@@ -19,5 +19,5 @@ The `TableCol` method does a similarity matrix of a given column of data in a ta
 ```Go
 	rels = etable.NewIdxView(ss.TstTrlLog)
 	rels.SortCol(ss.TstTrlLog.ColIdx("TrialName"), true) // any repeated trial names will be grouped
-	ss.HiddenRel.SimMat.TableCol(rels, "Hidden", "TrialName", metric.Cosine64)
+	ss.HiddenRel.SimMat.TableCol(rels, "Hidden", "TrialName", true, metric.Cosine64) // true = blank repeats
 ```
