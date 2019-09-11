@@ -14,7 +14,7 @@ Welcome to the `etable` wiki!
     + [[Splits]] -- how to split a table into multiple subsets -- a "pivot table" -- key function for advanced analysis
     + [[Agg]] -- how to aggregate over table splits
 * [[SimMat]] -- similarity / distance matrix computation
-    + [[Metrics]] -- similarity / distance metrics
+    + [[Metric]] -- similarity / distance metrics
 * [[PCA]] -- principal components analysis and covariance matrix functions
 * [[Clust]] -- standard agglomerative hierarchical clustering and plotting
 * [[Norm]] -- computing "norms" of vectors (L1 or Abs, L2 or Euclidean) and normalizing, thresholding, etc
