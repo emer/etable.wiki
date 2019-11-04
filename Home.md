@@ -7,6 +7,7 @@ Welcome to the `etable` wiki!
 * [[Views]] -- GUI views of etable data structures (Tensors, Tables, SimMat matricies)
 * [[Tensor]] -- Special things for tensors, including reshaping, sub-spaces.
 * [[Table]] -- a `etable.Table` is essentially just a slice of `etensor.Tensor` columns, where the rows are the outer-most dimension of the Tensor (i.e., the first dimension for RowMajor).
+    + [[Table IO]] -- Some special header formatting allows CSV, TSV files to fully capture table structure.
     + [[Table Cell Access]] -- Convenient methods that access table cells
     + [[Table Index Views]] -- Powerful ways of viewing table through an extra set of indexes -- makes sorting, filtering etc very fast.
     + [[Sort]] -- how to sort a table
