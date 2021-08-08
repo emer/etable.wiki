@@ -2,6 +2,10 @@ Sorting, filtering, splitting, etc all take advantage of the **index view** of a
 
 See: [IdxView](https://godoc.org/github.com/emer/etable/etable#IdxView) for all the methods.
 
+```Go
+ix := etable.NewIdxView(et) // new view with all rows
+```
+
 # NewTable, SetTable
 
 To "cache out" an index view into a Table that is physically organized in the order of the indexes, use the `NewTable` or `SetTable` methods.
