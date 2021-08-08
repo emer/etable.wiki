@@ -7,7 +7,7 @@ GroupBy creates splits by grouping together all rows that have the same value in
 ```Go
 	byMethod := split.GroupBy(PlanetsAll, []string{"method"})
 	split.Agg(byMethod, "orbital_period", agg.AggMedian)
-	GpMethodOrbit = byMethod.AggsToTable(false) // false = include agg name in column
+	GpMethodOrbit = byMethod.AggsToTable(etable.AddAggName) // etable.AddAggName or etable.ColNameOnly for naming cols
 ```
 
 This creates the splits for the "method" column (`PlanetsAll` is an IdxView of the full set of data), and then [[Agg]] computes the Median of the column "orbital_period" for each group.  The last line caches out the aggregated data into a new table that can be viewed etc.
