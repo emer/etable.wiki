@@ -6,7 +6,7 @@ Instead, you first create an [IdxView](https://godoc.org/github.com/emer/etable/
 
 ```Go
 sidx := etable.NewIdxView(&MyTable)
-sidx.SortColName("Name", true) // true = ascending
+sidx.SortColName("Name", etable.Ascending) // etable.Ascending or etable.Descending
 SortedTable := sidx.NewTable() // turn an IdxView back into a new Table organized in order of indexes
 ```
 
